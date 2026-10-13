@@ -138,7 +138,7 @@ https://raw.githubusercontent.com/seal-sec-demo-2/json-payload/main/payload.json
 
 **Unpatched result:** The browser shows an error / connection reset — the app crashed with a `StackOverflowException` in `JsonSerializerInternalReader.CreateValueInternal`. The process is dead.
 
-**Patched result (after Seal):** The page shows **"Blocked by Seal patch: MaxDepth of 64 has been exceeded."** — Newtonsoft.Json's patched recursion limit rejected the deep payload. The server continues running normally.
+**Patched result (after Seal):** The page shows **"Blocked by Seal patch: MaxDepth of 128 has been exceeded."** — Newtonsoft.Json's patched recursion limit rejected the deep payload. The server continues running normally.
 
 ### 3. Apply Seal Security Fix
 
@@ -291,14 +291,14 @@ https://raw.githubusercontent.com/seal-sec-demo-2/json-payload/main/payload.json
 2. **Show Seal's solution** — Open Seal Dashboard, show `Newtonsoft.Json 12.0.2-sp1` is available
 3. **Approve remediation** — In the Seal UI, approve Newtonsoft.Json 12.0.2 → 12.0.2-sp1
 4. **Run the patched app** — Re-trigger the "Seal Security Remediation" workflow (same settings)
-5. **Test the exploit again** — Paste the same payload URL → **"Blocked by Seal patch: MaxDepth of 64 has been exceeded."** (server keeps running)
+5. **Test the exploit again** — Paste the same payload URL → **"Blocked by Seal patch: MaxDepth of 128 has been exceeded."** (server keeps running)
 
 ### What to expect
 
 | Scenario | Result |
 |----------|--------|
 | **Unpatched** (Newtonsoft.Json 12.0.2) | Browser shows connection reset / error — app crashed with `StackOverflowException` (process dead) |
-| **Seal-patched** (Newtonsoft.Json 12.0.2-sp1) | Page shows **"Blocked by Seal patch: MaxDepth of 64 has been exceeded."** — server keeps running |
+| **Seal-patched** (Newtonsoft.Json 12.0.2-sp1) | Page shows **"Blocked by Seal patch: MaxDepth of 128 has been exceeded."** — server keeps running |
 
 ### Key talking points
 
