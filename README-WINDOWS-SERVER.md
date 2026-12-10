@@ -15,9 +15,9 @@
 
 ## Prerequisites
 
-### 1. Install .NET 9.0 SDK (x64)
+### 1. Install .NET 10.0 SDK (x64)
 
-Download and install from [https://dotnet.microsoft.com/download/dotnet/9.0](https://dotnet.microsoft.com/download/dotnet/9.0).
+Download and install from [https://dotnet.microsoft.com/download/dotnet/10.0](https://dotnet.microsoft.com/download/dotnet/10.0).
 
 Choose: **Windows x64 SDK installer** (`.exe`)
 
@@ -628,7 +628,7 @@ v0.3.296 introduces new `.seal-config.yml` sections:
 
 Nothing about the Windows Server 2022 Standard hardware (Xeon Gold 5215, 8GB RAM, x64) or OS version (21H2) blocks Seal CLI operation. The requirements are:
 
-1. **.NET 9.0 SDK** (x64) — for building the demo app
+1. **.NET 10.0 SDK** (x64) — for building the demo app
 2. **Seal CLI v0.3.238** (Windows x64) — last release with a Windows binary
 3. **Outbound HTTPS access (TCP 443)** — to Seal's services and NuGet registries
 

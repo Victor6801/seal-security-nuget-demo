@@ -93,7 +93,7 @@ This demo also includes other vulnerable NuGet packages that Seal Security can p
 
 ## Prerequisites
 
-- .NET 9.0 SDK (or 8.0+)
+- .NET 10.0 SDK
 - Seal Security CLI ([download from onboarding](https://app.sealsecurity.io))
 - Seal Security Token
 
